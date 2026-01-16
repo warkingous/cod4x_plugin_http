@@ -17,7 +17,7 @@ httpget interprets the received contents as a string which can be read from the 
 
 #### Compiling:
 
-This plugin has been rewritten in C for better cross-platform compatibility. The original D version is still available in the `source/` directory.
+This plugin has been rewritten in C for better cross-platform compatibility. The original D version is here https://github.com/callofduty4x/cod4x_plugin_http.
 
 **C/C++ Build Instructions:**
 
@@ -48,11 +48,6 @@ gcc -fPIC -O2 -Wall -std=c99 -Iinclude -shared -o cod4x_http_plugin.dll src/main
 The plugin will be compiled as:
 - `cod4x_http_plugin.so` on Linux
 - `cod4x_http_plugin.dll` on Windows
-
-**Important:** You do NOT need the CoD4X server to compile the plugin. However, you may see "undefined reference" linker warnings/errors - this is normal! The CoD4X server provides these functions at runtime when the plugin is loaded.
-
-**Note:** The original D version can still be compiled with `dub --arch=x86 --build=release` if you have the D compiler installed.
-
 
 # Examples
 ## Simply JSON HTTP GET Request

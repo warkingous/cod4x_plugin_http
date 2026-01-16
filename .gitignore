@@ -1,0 +1,91 @@
+# Build directories
+build/
+out/
+bin/
+lib/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Testing/
+Makefile
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+
+# Visual Studio / MSBuild
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.db
+*.opendb
+.vs/
+.vscode/
+
+# Compiled binaries
+*.dll
+*.so
+*.dylib
+*.exe
+*.a
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.idb
+*.ipdb
+
+# Object files
+*.o
+*.obj
+*.lo
+*.slo
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.tlog
+*.recipe
+*.lastbuildstate
+unsuccessfulbuild
+vc*.pdb
+*.cache
+
+# IDE specific
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# vcpkg
+vcpkg_installed/
+vcpkg.applocal.log
+
+# Release/Debug subdirectories
+Debug/
+Release/
+x64/
+x86/
+Win32/
+
